@@ -1,0 +1,82 @@
+[
+  {
+    "id": "iphone-15-pro",
+    "titulo": "iPhone 15 Pro Max 256GB",
+    "descripcion": "El último buque insignia de Apple con chasis de titanio, chip A17 Pro y un sistema de cámaras revolucionario con zoom óptico de 5x.",
+    "url_imagen": "/images/smartphone.png",
+    "stock": 15,
+    "precio": 2499999
+  },
+  {
+    "id": "macbook-pro-m3",
+    "titulo": "MacBook Pro 14\" M3 Max",
+    "descripcion": "Rendimiento extremo para profesionales. Pantalla Liquid Retina XDR de 120Hz, 36GB de memoria unificada y 1TB SSD de almacenamiento superrápido.",
+    "url_imagen": "/images/laptop.png",
+    "stock": 8,
+    "precio": 4899999
+  },
+  {
+    "id": "sony-wh1000xm5",
+    "titulo": "Auriculares Sony WH-1000XM5",
+    "descripcion": "Líderes en cancelación de ruido activa del mercado. Hasta 30 horas de autonomía, audio de alta resolución y sensores inteligentes de presencia.",
+    "url_imagen": "/images/headphones.png",
+    "stock": 25,
+    "precio": 649999
+  },
+  {
+    "id": "apple-watch-s9",
+    "titulo": "Apple Watch Series 9 GPS",
+    "descripcion": "Tu compañero de salud esencial, ahora más potente gracias al chip S9. Pantalla súper brillante y control mediante el gesto de doble toque.",
+    "url_imagen": "/images/smartwatch.png",
+    "stock": 12,
+    "precio": 799999
+  },
+  {
+    "id": "galaxy-s24-ultra",
+    "titulo": "Samsung Galaxy S24 Ultra 512GB",
+    "descripcion": "El smartphone Android definitivo con Galaxy AI integrada, pantalla plana Dynamic AMOLED 2X de 120Hz, cámara de 200MP y S-Pen incluido.",
+    "url_imagen": "/images/smartphone.png",
+    "stock": 18,
+    "precio": 2349999
+  },
+  {
+    "id": "dell-xps-15",
+    "titulo": "Dell XPS 15 9530",
+    "descripcion": "La laptop de productividad premium con Intel Core i9 de 13ra generación, pantalla táctil OLED 3.5K, 32GB de RAM y gráficos NVIDIA RTX 4060.",
+    "url_imagen": "/images/laptop.png",
+    "stock": 5,
+    "precio": 3999999
+  },
+  {
+    "id": "bose-qc45",
+    "titulo": "Bose QuietComfort 45 Wireless",
+    "descripcion": "Comodidad legendaria y cancelación de ruido de primera clase. Modo Aware para escuchar tu entorno y ecualización optimizada según el volumen.",
+    "url_imagen": "/images/headphones.png",
+    "stock": 20,
+    "precio": 589999
+  },
+  {
+    "id": "galaxy-watch-6",
+    "titulo": "Samsung Galaxy Watch 6 Classic",
+    "descripcion": "Elegancia clásica con bisel giratorio físico. Análisis detallado de composición corporal, monitoreo de sueño avanzado y conectividad LTE.",
+    "url_imagen": "/images/smartwatch.png",
+    "stock": 14,
+    "precio": 549999
+  },
+  {
+    "id": "ipad-pro-m2",
+    "titulo": "iPad Pro 12.9\" M2 Wi-Fi",
+    "descripcion": "Rendimiento asombroso y pantalla Liquid Retina XDR Mini-LED. Compatible con Apple Pencil de 2da generación y Magic Keyboard para máxima versatilidad.",
+    "url_imagen": "/images/laptop.png",
+    "stock": 10,
+    "precio": 1899999
+  },
+  {
+    "id": "airpods-pro-2",
+    "titulo": "Apple AirPods Pro (2.ª generación)",
+    "descripcion": "Cancelación activa de ruido hasta dos veces más potente, audio adaptativo, carga USB-C con MagSafe y control táctil directo desde los bastones.",
+    "url_imagen": "/images/headphones.png",
+    "stock": 30,
+    "precio": 449999
+  }
+]
